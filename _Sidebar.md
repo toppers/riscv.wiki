@@ -2,3 +2,4 @@
 - リファレンス
     - [RISC-V Instruction Set Manual](https://github.com/riscv/riscv-isa-manual?tab=readme-ov-file)
     - [Ratified Extensions](https://wiki.riscv.org/display/HOME/Ratified+Extensions)
+    - [Profiles](https://github.com/riscv/riscv-profiles)
