@@ -1,1 +1,3 @@
 - [[Home]]
+- リファレンス
+    - [RISC-V Instruction Set Manual](https://github.com/riscv/riscv-isa-manual?tab=readme-ov-file)
